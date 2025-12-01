@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrology Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Astrology Insights</h1>
+            <p>Enter your details to get your astrological sign</p>
+        </header>
+
+        <form id="astrology-form">
+            <div class="input-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your first name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="surname">Surname:</label>
+                <input type="text" id="surname" placeholder="Enter your surname" required>
+            </div>
+
+            <div class="input-group">
+                <label for="dob-day">Date of Birth:</label>
+                <input type="number" id="dob-day" placeholder="DD" min="1" max="31" required>
+            </div>
+
+            <div class="input-group">
+                <label for="dob-month">Month:</label>
+                <input type="number" id="dob-month" placeholder="MM" min="1" max="12" required>
+            </div>
+
+            <div class="input-group">
+                <label for="dob-year">Year:</label>
+                <input type="number" id="dob-year" placeholder="YYYY" required>
+            </div>
+
+            <button type="submit" id="submit-btn">Get Your Sign</button>
+        </form>
+
+        <div id="result" class="result">
+            <!-- Result will be displayed here -->
+        </div>
+    </div>
+
+    <script src="first.js"></script>
+</body>
+</html>

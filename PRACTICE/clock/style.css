@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #282c34;
+    color: white;
+}
+#clock {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
+.start {
+    background-color: green;
+    color: white;
+}
+.stop {
+    background-color: red;
+    color: white;
+}
